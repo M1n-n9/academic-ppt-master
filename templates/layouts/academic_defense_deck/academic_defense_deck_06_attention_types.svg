@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <!-- sidebar (module 2) -->
+  <rect x="0" y="0" width="176" height="720" fill="#F2F5FA"/>
+  <line x1="176" y1="0" x2="176" y2="720" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="0" y="0" width="176" height="92" fill="#16365C"/>
+  <text x="20" y="40" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#FFFFFF">ATTENTION</text>
+  <text x="20" y="59" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.72">IS ALL YOU NEED</text>
+  <text x="20" y="80" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="9" fill="#FFFFFF" fill-opacity="0.5">arXiv:1706.03762</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="28" y="155" font-size="11" fill="#8A93A0">01</text><text x="52" y="155" font-size="14.5" font-weight="600" fill="#44505F">研究背景与目的</text>
+    <rect x="10" y="200" width="158" height="52" rx="8" fill="#16365C"/><rect x="10" y="200" width="4" height="52" fill="#C0392B"/>
+    <text x="28" y="231" font-size="11" font-weight="700" fill="#FFFFFF">02</text><text x="52" y="231" font-size="14.5" font-weight="700" fill="#FFFFFF">技术路径</text>
+    <text x="28" y="307" font-size="11" fill="#8A93A0">03</text><text x="52" y="307" font-size="14.5" font-weight="600" fill="#44505F">研讨成果</text>
+    <text x="28" y="383" font-size="11" fill="#8A93A0">04</text><text x="52" y="383" font-size="14.5" font-weight="600" fill="#44505F">研究结论</text>
+    <text x="28" y="459" font-size="11" fill="#8A93A0">05</text><text x="52" y="459" font-size="14.5" font-weight="600" fill="#44505F">展望与借鉴</text>
+  </g>
+  <text x="20" y="694" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="10" fill="#8A93A0">课题组 · 文献汇报</text>
+
+  <text x="196" y="60" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" font-weight="700" fill="#16365C"><tspan fill="#C0392B">»»</tspan>　2.2　三种注意力用法，配正弦位置编码补回顺序</text>
+  <line x1="196" y1="74" x2="1232" y2="74" stroke="#16365C" stroke-width="1.5"/><circle cx="1232" cy="74" r="3.5" fill="#16365C"/>
+
+  <!-- 3 attention-type cards -->
+  <!-- card1 -->
+  <rect x="196" y="90" width="334" height="330" rx="10" fill="#EEF3FA"/>
+  <rect x="220" y="112" width="24" height="24" rx="4" fill="#16365C"/><text x="232" y="129" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="254" y="130" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16.5" font-weight="700" fill="#16365C">编码器自注意力</text>
+  <g font-family="'Helvetica Neue', Arial, sans-serif">
+    <rect x="220" y="156" width="86" height="34" rx="6" fill="#DCE6F5" stroke="#9DB6DC" stroke-width="1.2"/><text x="263" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#16365C">Q = K = V</text>
+    <text x="318" y="178" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5B6573">← 上一层输出</text>
+  </g>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="220" y="232" font-size="14.5">每个位置可关注输入序列的</text>
+    <text x="220" y="256" font-size="14.5">全部位置，无方向限制。</text>
+    <text x="220" y="296" font-size="13.5" fill="#5B6573">作用：在编码端构建上下文，</text>
+    <text x="220" y="318" font-size="13.5" fill="#5B6573">捕捉句内任意词对的依赖。</text>
+    <text x="220" y="372" font-size="13" fill="#16365C" font-weight="700">关注范围：全序列双向</text>
+  </g>
+  <!-- card2 -->
+  <rect x="546" y="90" width="334" height="330" rx="10" fill="#FBEEEC"/>
+  <rect x="570" y="112" width="24" height="24" rx="4" fill="#C0392B"/><text x="582" y="129" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="604" y="130" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16.5" font-weight="700" fill="#C0392B">解码器掩码自注意力</text>
+  <g font-family="'Helvetica Neue', Arial, sans-serif">
+    <rect x="570" y="156" width="86" height="34" rx="6" fill="#F8DEE2" stroke="#E3A7B0" stroke-width="1.2"/><text x="613" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2430">Q = K = V</text>
+    <text x="668" y="178" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5B6573">← 已生成部分</text>
+  </g>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="570" y="232" font-size="14.5">掩码屏蔽未来位置，</text>
+    <text x="570" y="256" font-size="14.5">位置 i 只能看到 &lt; i。</text>
+    <text x="570" y="296" font-size="13.5" fill="#5B6573">作用：保证自回归生成不</text>
+    <text x="570" y="318" font-size="13.5" fill="#5B6573">「偷看」未来，避免信息泄漏。</text>
+    <text x="570" y="372" font-size="13" fill="#C0392B" font-weight="700">关注范围：仅历史（左向）</text>
+  </g>
+  <!-- card3 -->
+  <rect x="896" y="90" width="336" height="330" rx="10" fill="#F3F0FA"/>
+  <rect x="920" y="112" width="24" height="24" rx="4" fill="#16365C"/><text x="932" y="129" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="954" y="130" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16.5" font-weight="700" fill="#16365C">编码–解码交叉注意力</text>
+  <g font-family="'Helvetica Neue', Arial, sans-serif">
+    <rect x="920" y="156" width="64" height="34" rx="6" fill="#E4DEF0" stroke="#B7A9D6" stroke-width="1.2"/><text x="952" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#1C2430">Q ← 解码</text>
+    <rect x="992" y="156" width="90" height="34" rx="6" fill="#DCE6F5" stroke="#9DB6DC" stroke-width="1.2"/><text x="1037" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#16365C">K,V ← 编码</text>
+  </g>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="920" y="232" font-size="14.5">每个输出位置去聚合</text>
+    <text x="920" y="256" font-size="14.5">整段源序列的信息。</text>
+    <text x="920" y="296" font-size="13.5" fill="#5B6573">作用：实现源–目标对齐，</text>
+    <text x="920" y="318" font-size="13.5" fill="#5B6573">取代传统的 seq2seq 注意力。</text>
+    <text x="920" y="372" font-size="13" fill="#16365C" font-weight="700">关注范围：目标→全部源</text>
+  </g>
+
+  <!-- positional encoding panel -->
+  <rect x="196" y="436" width="1036" height="220" rx="10" fill="#F4F6F9"/>
+  <rect x="220" y="460" width="24" height="24" rx="4" fill="#16365C"/><text x="232" y="477" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">+</text>
+  <text x="254" y="478" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="700" fill="#16365C">正弦位置编码　Positional Encoding</text>
+  <rect x="220" y="496" width="560" height="120" rx="8" fill="#EEF3FA"/>
+  <text x="500" y="540" text-anchor="middle" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="19" font-weight="700" fill="#16365C">PE(pos, 2i)   = sin( pos / 10000^(2i/d) )</text>
+  <text x="500" y="576" text-anchor="middle" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="19" font-weight="700" fill="#16365C">PE(pos, 2i+1) = cos( pos / 10000^(2i/d) )</text>
+  <text x="500" y="602" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12.5" fill="#5B6573">自注意力本身无序，需把位置信息加到词嵌入上</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <circle cx="816" cy="522" r="3.5" fill="#16365C"/><text x="830" y="528" font-size="14.5" font-weight="600">无需训练参数，按公式直接生成</text>
+    <circle cx="816" cy="560" r="3.5" fill="#16365C"/><text x="830" y="566" font-size="14.5" font-weight="600">波长几何级数 2π → 10000·2π</text>
+    <text x="830" y="588" font-size="13" fill="#5B6573">便于模型学习相对位置关系</text>
+    <circle cx="816" cy="620" r="3.5" fill="#16365C"/><text x="830" y="626" font-size="14.5" font-weight="600">可外推到更长序列；与可学习编码效果相当</text>
+  </g>
+
+  <line x1="196" y1="684" x2="1232" y2="684" stroke="#D8E0EC" stroke-width="1"/>
+  <text x="196" y="704" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#8A93A0">② 技术路径 · Vaswani et al. 2017 · §3.2.3 / §3.5</text>
+  <text x="1232" y="704" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#8A93A0">06 / 12</text>
+</svg>

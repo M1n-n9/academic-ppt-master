@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_06_result_figure · content/dense module ③. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; figure-first. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="tab" x="64" y="72" width="6" height="28" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="96" font-size="32" font-weight="700">{{ASSERTION_TITLE}}</text>
+  </g>
+  <g id="figure-1" font-family="'SF Mono', Consolas, 'Courier New', monospace">
+    <rect x="356" y="148" width="568" height="356" fill="#F4F6F9" stroke="#E2E7EE" stroke-width="1" rx="2"/>
+    <text x="640" y="330" font-size="13" fill="#5B6573" text-anchor="middle">[ FIGURE PLACEHOLDER · 16:10 ]</text>
+    <text x="640" y="534" font-size="13" fill="#5B6573" text-anchor="middle">{{FIGURE_CAPTION}}</text>
+  </g>
+  <g id="takeaway" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="356" y="572" width="6" height="44" fill="#14365C"/>
+    <text x="380" y="602" font-size="20" font-weight="600" fill="#14365C">{{TAKEAWAY}}</text>
+  </g>
+  <line x1="64" y1="672" x2="1216" y2="672" stroke="#E2E7EE" stroke-width="1"/>
+  <g id="meta" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="696" font-size="12">{{SOURCE}}</text>
+    <text x="640" y="696" font-size="12" text-anchor="middle">{{MODULE_NAME}}</text>
+    <text x="1216" y="696" font-size="12" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

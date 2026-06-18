@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "academic-ppt-master",
+  "description": "Turn academic papers into editable PowerPoint decks for paper reading, journal clubs, thesis defense, and group reports. Uses a 5-module research-report structure, academic visual presets, SVG to DrawingML conversion, and optional user templates.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/M1n-n9/academic-ppt-master",
+  "license": "MIT; see ATTRIBUTION.md",
+  "keywords": [
+    "pptx",
+    "presentation",
+    "powerpoint",
+    "svg",
+    "drawingml",
+    "academic",
+    "research",
+    "paper-reading",
+    "journal-club",
+    "paper-report",
+    "skill"
+  ],
+  "skills": "./"
+}

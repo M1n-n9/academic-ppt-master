@@ -1,0 +1,29 @@
+{
+  "academic_paper_report": {
+    "summary": "Paper-reading / journal-club report (文献汇报) — 10 archetypes for the 5-module structure: cover, roadmap, section-divider, background, method-pipeline, result-figure, result-table, conclusion, outlook, ending. White field + single dark accent. Pair with mode academic + visual_style academic-clean + an academic-* brand (or use the academic_paper deck preset).",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "page_types": [
+      "cover",
+      "toc",
+      "chapter",
+      "content",
+      "ending"
+    ]
+  },
+  "academic_defense_deck": {
+    "summary": "Dense academic-defense deck (答辩/开题/中期/detailed 文献汇报) — LEFT-SIDEBAR-TOC chrome + 12 multi-panel SUBSTANCE boards for the 5-module structure: cover, roadmap, background(4-col瓶颈+对比图), goal+贡献, architecture+超参表, attention-types+PE公式, mechanism(公式+图+流程), complexity(Table1), results(Table2+柱状图+KPI), ablation(Table3+注意力可视化), conclusion, outlook+QA. Lands concrete numbers / redrawn tables / paper figures on every block. Pair with mode academic (dense-defense) + visual_style academic-defense + brand academic-navy."
+  },
+  "academic_defense": {
+    "summary": "Thesis defense, academic presentations, research progress reports, grant applications.",
+    "canvas_format": "ppt169",
+    "page_count": 5,
+    "page_types": [
+      "cover",
+      "toc",
+      "chapter",
+      "content",
+      "ending"
+    ]
+  }
+}

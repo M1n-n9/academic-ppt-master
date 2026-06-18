@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <text x="72" y="34" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="600" letter-spacing="1.5" fill="#16365C">JOURNAL CLUB · 文献汇报</text>
+  <text x="1208" y="34" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#5B6573">ROADMAP · 本期目录</text>
+  <line x1="72" y1="44" x2="1208" y2="44" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="72" y="86" width="11" height="11" fill="#16365C"/>
+  <text x="94" y="98" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="28" font-weight="700" fill="#1C2430">本期目录<tspan font-size="20" font-weight="400" fill="#8A93A0">　/ 五模块 · 12 页</tspan></text>
+  <line x1="72" y1="118" x2="1208" y2="118" stroke="#16365C" stroke-width="1.5"/><circle cx="1208" cy="118" r="3.5" fill="#16365C"/>
+
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <!-- M1 -->
+    <text x="78" y="184" font-size="46" font-weight="700" fill="#16365C">01</text>
+    <text x="188" y="168" font-size="22" font-weight="700" fill="#1C2430">研究背景与目的</text>
+    <text x="188" y="196" font-size="14.5" fill="#5B6573">顺序计算瓶颈与长程依赖　·　研究目标与三大核心贡献</text>
+    <text x="1208" y="182" text-anchor="end" font-size="14" font-weight="600" fill="#16365C">P03 – 04</text>
+    <line x1="72" y1="214" x2="1208" y2="214" stroke="#E6EBF2" stroke-width="1"/>
+    <!-- M2 -->
+    <text x="78" y="270" font-size="46" font-weight="700" fill="#16365C">02</text>
+    <text x="188" y="254" font-size="22" font-weight="700" fill="#1C2430">技术路径</text>
+    <text x="188" y="282" font-size="14.5" fill="#5B6573">整体架构：Encoder–Decoder 各 6 层　·　三种注意力 + 正弦位置编码</text>
+    <text x="1208" y="268" text-anchor="end" font-size="14" font-weight="600" fill="#16365C">P05 – 06</text>
+    <line x1="72" y1="300" x2="1208" y2="300" stroke="#E6EBF2" stroke-width="1"/>
+    <!-- M3 core -->
+    <rect x="64" y="312" width="1152" height="118" rx="8" fill="#EEF3FA"/>
+    <text x="86" y="384" font-size="46" font-weight="700" fill="#16365C">03</text>
+    <text x="196" y="356" font-size="22" font-weight="700" fill="#1C2430">研讨成果 <tspan font-size="14" font-weight="700" fill="#C0392B">★ 核心 · 4 页</tspan></text>
+    <text x="196" y="384" font-size="14.5" fill="#5B6573">缩放点积 + 多头注意力机制　·　复杂度分析（O(1) 路径）</text>
+    <text x="196" y="408" font-size="14.5" fill="#5B6573">WMT'14 翻译实验（28.4 / 41.8 BLEU）　·　关键超参消融</text>
+    <text x="1196" y="378" text-anchor="end" font-size="14" font-weight="600" fill="#16365C">P07 – 10</text>
+    <!-- M4 -->
+    <text x="78" y="496" font-size="46" font-weight="700" fill="#16365C">04</text>
+    <text x="188" y="480" font-size="22" font-weight="700" fill="#1C2430">研究结论与讨论</text>
+    <text x="188" y="508" font-size="14.5" fill="#5B6573">更快 / 更并行 / 更强 / 更易迁移　·　对本课题组的启发</text>
+    <text x="1208" y="494" text-anchor="end" font-size="14" font-weight="600" fill="#16365C">P11</text>
+    <line x1="72" y1="526" x2="1208" y2="526" stroke="#E6EBF2" stroke-width="1"/>
+    <!-- M5 -->
+    <text x="78" y="582" font-size="46" font-weight="700" fill="#16365C">05</text>
+    <text x="188" y="566" font-size="22" font-weight="700" fill="#1C2430">展望与借鉴</text>
+    <text x="188" y="594" font-size="14.5" fill="#5B6573">O(n²) 局限与高效注意力方向　·　可直接复用的参考价值</text>
+    <text x="1208" y="580" text-anchor="end" font-size="14" font-weight="600" fill="#16365C">P12</text>
+    <line x1="72" y1="612" x2="1208" y2="612" stroke="#E6EBF2" stroke-width="1"/>
+  </g>
+
+  <line x1="72" y1="680" x2="1208" y2="680" stroke="#D8E0EC" stroke-width="1"/>
+  <text x="72" y="702" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#8A93A0">Attention Is All You Need · 课题组文献汇报</text>
+  <text x="1208" y="702" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#8A93A0">02 / 12</text>
+</svg>

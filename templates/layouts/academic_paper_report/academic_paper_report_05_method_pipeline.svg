@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_05_method_pipeline · content/dense module ②. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; rx 0-4. -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#14365C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="tab" x="64" y="72" width="6" height="28" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="96" font-size="32" font-weight="700">{{ASSERTION_TITLE}}</text>
+  </g>
+  <g id="key-message" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5B6573">
+    <text x="86" y="138" font-size="20" font-weight="600">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="step-1" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="64" y="320" width="248" height="120" fill="#F4F6F9" stroke="#E2E7EE" stroke-width="1" rx="2"/>
+    <rect x="64" y="320" width="6" height="120" fill="#14365C"/>
+    <text x="88" y="360" font-size="13" font-weight="600" fill="#14365C">STEP 01</text>
+    <text x="88" y="392" font-size="18" font-weight="700" fill="#1C2430">{{STEP_1_LABEL}}</text>
+    <text x="88" y="420" font-size="14" font-weight="400" fill="#5B6573">{{STEP_1_DESC}}</text>
+  </g>
+  <line x1="318" y1="380" x2="350" y2="380" stroke="#14365C" stroke-width="2" marker-end="url(#arrow)"/>
+  <g id="step-2" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="362" y="320" width="248" height="120" fill="#F4F6F9" stroke="#E2E7EE" stroke-width="1" rx="2"/>
+    <rect x="362" y="320" width="6" height="120" fill="#14365C"/>
+    <text x="386" y="360" font-size="13" font-weight="600" fill="#14365C">STEP 02</text>
+    <text x="386" y="392" font-size="18" font-weight="700" fill="#1C2430">{{STEP_2_LABEL}}</text>
+    <text x="386" y="420" font-size="14" font-weight="400" fill="#5B6573">{{STEP_2_DESC}}</text>
+  </g>
+  <line x1="616" y1="380" x2="648" y2="380" stroke="#14365C" stroke-width="2" marker-end="url(#arrow)"/>
+  <g id="step-3" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="660" y="320" width="248" height="120" fill="#F4F6F9" stroke="#E2E7EE" stroke-width="1" rx="2"/>
+    <rect x="660" y="320" width="6" height="120" fill="#14365C"/>
+    <text x="684" y="360" font-size="13" font-weight="600" fill="#14365C">STEP 03</text>
+    <text x="684" y="392" font-size="18" font-weight="700" fill="#1C2430">{{STEP_3_LABEL}}</text>
+    <text x="684" y="420" font-size="14" font-weight="400" fill="#5B6573">{{STEP_3_DESC}}</text>
+  </g>
+  <line x1="914" y1="380" x2="946" y2="380" stroke="#14365C" stroke-width="2" marker-end="url(#arrow)"/>
+  <g id="step-4" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="958" y="320" width="248" height="120" fill="#14365C" stroke="#14365C" stroke-width="1" rx="2"/>
+    <text x="982" y="360" font-size="13" font-weight="600" fill="#FFFFFF" fill-opacity="0.7">STEP 04</text>
+    <text x="982" y="392" font-size="18" font-weight="700" fill="#FFFFFF">{{STEP_4_LABEL}}</text>
+    <text x="982" y="420" font-size="14" font-weight="400" fill="#FFFFFF" fill-opacity="0.85">{{STEP_4_DESC}}</text>
+  </g>
+  <line x1="64" y1="672" x2="1216" y2="672" stroke="#E2E7EE" stroke-width="1"/>
+  <g id="meta" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="696" font-size="12">{{SOURCE}}</text>
+    <text x="640" y="696" font-size="12" text-anchor="middle">{{MODULE_NAME}}</text>
+    <text x="1216" y="696" font-size="12" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

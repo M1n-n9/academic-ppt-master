@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="coverbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E2742"/><stop offset="1" stop-color="#16365C"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#coverbg)"/>
+  <g fill="#FFFFFF" fill-opacity="0.05">
+    <rect x="980" y="470" width="34" height="34"/><rect x="1018" y="470" width="34" height="34" fill-opacity="0.09"/><rect x="1056" y="470" width="34" height="34"/><rect x="1094" y="470" width="34" height="34" fill-opacity="0.13"/><rect x="1132" y="470" width="34" height="34"/><rect x="1170" y="470" width="34" height="34" fill-opacity="0.07"/>
+    <rect x="980" y="508" width="34" height="34" fill-opacity="0.10"/><rect x="1018" y="508" width="34" height="34"/><rect x="1056" y="508" width="34" height="34" fill-opacity="0.16"/><rect x="1094" y="508" width="34" height="34"/><rect x="1132" y="508" width="34" height="34" fill-opacity="0.08"/><rect x="1170" y="508" width="34" height="34"/>
+    <rect x="980" y="546" width="34" height="34"/><rect x="1018" y="546" width="34" height="34" fill-opacity="0.12"/><rect x="1056" y="546" width="34" height="34"/><rect x="1094" y="546" width="34" height="34" fill-opacity="0.20"/><rect x="1132" y="546" width="34" height="34"/><rect x="1170" y="546" width="34" height="34" fill-opacity="0.10"/>
+    <rect x="980" y="584" width="34" height="34" fill-opacity="0.07"/><rect x="1018" y="584" width="34" height="34"/><rect x="1056" y="584" width="34" height="34" fill-opacity="0.11"/><rect x="1094" y="584" width="34" height="34"/><rect x="1132" y="584" width="34" height="34" fill-opacity="0.14"/><rect x="1170" y="584" width="34" height="34"/>
+  </g>
+  <text x="72" y="84" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" letter-spacing="2" fill="#FFFFFF" fill-opacity="0.66">JOURNAL CLUB · 文献汇报</text>
+  <text x="1208" y="84" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#FFFFFF" fill-opacity="0.62">01 / 12</text>
+  <rect x="74" y="266" width="76" height="6" fill="#C0392B"/>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#FFFFFF">
+    <text x="70" y="394" font-size="94" font-weight="700" letter-spacing="-1">Attention Is</text>
+    <text x="70" y="490" font-size="94" font-weight="700" letter-spacing="-1">All You Need</text>
+  </g>
+  <text x="74" y="552" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="400" fill="#FFFFFF" fill-opacity="0.88">Transformer — 完全基于注意力机制的序列转换模型</text>
+  <text x="74" y="586" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" fill="#FFFFFF" fill-opacity="0.6">提出自注意力架构，摆脱循环与卷积，刷新机器翻译 SOTA 并奠定 BERT / GPT 的基座</text>
+  <line x1="74" y1="640" x2="1208" y2="640" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="74" y="672" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="1" fill="#FFFFFF" fill-opacity="0.66">Vaswani, Shazeer, Parmar et al. · 31st NIPS 2017 · Google Brain / Google Research</text>
+  <text x="1208" y="672" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="1" fill="#FFFFFF" fill-opacity="0.66">arXiv:1706.03762</text>
+</svg>

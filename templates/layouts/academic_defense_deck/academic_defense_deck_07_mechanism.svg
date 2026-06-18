@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><polygon points="0,0 10,5 0,10" fill="#16365C"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <!-- sidebar (module 3) -->
+  <rect x="0" y="0" width="176" height="720" fill="#F2F5FA"/>
+  <line x1="176" y1="0" x2="176" y2="720" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="0" y="0" width="176" height="92" fill="#16365C"/>
+  <text x="20" y="40" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#FFFFFF">ATTENTION</text>
+  <text x="20" y="59" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.72">IS ALL YOU NEED</text>
+  <text x="20" y="80" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="9" fill="#FFFFFF" fill-opacity="0.5">arXiv:1706.03762</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="28" y="155" font-size="11" fill="#8A93A0">01</text><text x="52" y="155" font-size="14.5" font-weight="600" fill="#44505F">研究背景与目的</text>
+    <text x="28" y="231" font-size="11" fill="#8A93A0">02</text><text x="52" y="231" font-size="14.5" font-weight="600" fill="#44505F">技术路径</text>
+    <rect x="10" y="276" width="158" height="52" rx="8" fill="#16365C"/><rect x="10" y="276" width="4" height="52" fill="#C0392B"/>
+    <text x="28" y="307" font-size="11" font-weight="700" fill="#FFFFFF">03</text><text x="52" y="307" font-size="14.5" font-weight="700" fill="#FFFFFF">研讨成果</text>
+    <text x="28" y="383" font-size="11" fill="#8A93A0">04</text><text x="52" y="383" font-size="14.5" font-weight="600" fill="#44505F">研究结论</text>
+    <text x="28" y="459" font-size="11" fill="#8A93A0">05</text><text x="52" y="459" font-size="14.5" font-weight="600" fill="#44505F">展望与借鉴</text>
+  </g>
+  <text x="20" y="694" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="10" fill="#8A93A0">课题组 · 文献汇报</text>
+
+  <text x="196" y="60" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" font-weight="700" fill="#16365C"><tspan fill="#C0392B">»»</tspan>　3.1　核心机制：缩放点积 + 多头注意力</text>
+  <line x1="196" y1="74" x2="1232" y2="74" stroke="#16365C" stroke-width="1.5"/><circle cx="1232" cy="74" r="3.5" fill="#16365C"/>
+
+  <!-- formula hero -->
+  <rect x="196" y="88" width="1036" height="96" rx="10" fill="#EEF3FA"/>
+  <rect x="196" y="88" width="6" height="96" fill="#16365C"/>
+  <text x="714" y="138" text-anchor="middle" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="31" font-weight="700" fill="#16365C">Attention(Q, K, V) = softmax( QK^T / √d_k ) · V</text>
+  <text x="714" y="168" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14.5" fill="#5B6573">用 Q 与 K 的点积算相似度 → 除以 √d_k 缩放 → softmax 归一化为权重 → 对 V 加权求和</text>
+
+  <!-- panel1: scaled fig -->
+  <rect x="196" y="200" width="334" height="456" rx="10" fill="#FFFFFF" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="220" y="222" width="24" height="24" rx="4" fill="#16365C"/><text x="232" y="239" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="254" y="240" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#16365C">缩放点积注意力</text>
+  <image x="238" y="258" width="250" height="330" xlink:href="../images/fig2_scaled_attention.png" preserveAspectRatio="xMidYMid meet"/>
+  <text x="363" y="616" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12.5" fill="#5B6573">图 2a · 论文 Fig.2 左</text>
+  <text x="363" y="638" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12.5" fill="#C0392B" font-weight="700">÷ √d_k 防止点积过大致梯度消失</text>
+
+  <!-- panel2: redrawn flow -->
+  <rect x="546" y="200" width="334" height="456" rx="10" fill="#F4F6F9"/>
+  <rect x="570" y="222" width="24" height="24" rx="4" fill="#16365C"/><text x="582" y="239" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="604" y="240" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#16365C">四步拆解</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="588" y="266" width="250" height="46" rx="8" fill="#DCE6F5" stroke="#9DB6DC" stroke-width="1.5"/><text x="713" y="288" text-anchor="middle" font-size="15" font-weight="600" fill="#16365C">① 打分　QK^T</text><text x="713" y="305" text-anchor="middle" font-size="11" fill="#16365C">查询与键的点积相似度</text>
+    <rect x="588" y="338" width="250" height="46" rx="8" fill="#FBF1CE" stroke="#E0C97A" stroke-width="1.5"/><text x="713" y="360" text-anchor="middle" font-size="15" font-weight="600" fill="#1C2430">② 缩放　÷ √d_k</text><text x="713" y="377" text-anchor="middle" font-size="11" fill="#5B6573">稳定梯度，d_k = 64</text>
+    <rect x="588" y="410" width="250" height="46" rx="8" fill="#DCEBDC" stroke="#9CC79B" stroke-width="1.5"/><text x="713" y="432" text-anchor="middle" font-size="15" font-weight="600" fill="#1C2430">③ SoftMax 归一化</text><text x="713" y="449" text-anchor="middle" font-size="11" fill="#5B6573">得到每个位置的注意力权重</text>
+    <rect x="588" y="482" width="250" height="46" rx="8" fill="#E4DEF0" stroke="#B7A9D6" stroke-width="1.5"/><text x="713" y="504" text-anchor="middle" font-size="15" font-weight="600" fill="#1C2430">④ 加权求和　· V</text><text x="713" y="521" text-anchor="middle" font-size="11" fill="#5B6573">按权重聚合值向量</text>
+    <line x1="713" y1="312" x2="713" y2="336" stroke="#16365C" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="713" y1="384" x2="713" y2="408" stroke="#16365C" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="713" y1="456" x2="713" y2="480" stroke="#16365C" stroke-width="2" marker-end="url(#ar)"/>
+  </g>
+  <text x="713" y="556" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12.5" fill="#5B6573">可选掩码在 ② 之后、③ 之前施加</text>
+  <text x="713" y="620" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#16365C" font-weight="700">全程矩阵运算 → 高度并行</text>
+
+  <!-- panel3: multihead fig -->
+  <rect x="896" y="200" width="336" height="456" rx="10" fill="#FFFFFF" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="920" y="222" width="24" height="24" rx="4" fill="#16365C"/><text x="932" y="239" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="954" y="240" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" font-weight="700" fill="#16365C">多头注意力</text>
+  <image x="952" y="258" width="244" height="312" xlink:href="../images/fig2_multihead.png" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1064" y="600" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12.5" fill="#5B6573">图 2b · 论文 Fig.2 右</text>
+  <text x="1064" y="626" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#16365C" font-weight="700">h = 8 头 × d_k = 64，并行后拼接</text>
+
+  <line x1="196" y1="684" x2="1232" y2="684" stroke="#D8E0EC" stroke-width="1"/>
+  <text x="196" y="704" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#8A93A0">③ 研讨成果 · Vaswani et al. 2017 · §3.2</text>
+  <text x="1232" y="704" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#8A93A0">07 / 12</text>
+</svg>

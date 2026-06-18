@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <!-- sidebar (module 5) -->
+  <rect x="0" y="0" width="176" height="720" fill="#F2F5FA"/>
+  <line x1="176" y1="0" x2="176" y2="720" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="0" y="0" width="176" height="92" fill="#16365C"/>
+  <text x="20" y="40" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#FFFFFF">ATTENTION</text>
+  <text x="20" y="59" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.72">IS ALL YOU NEED</text>
+  <text x="20" y="80" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="9" fill="#FFFFFF" fill-opacity="0.5">arXiv:1706.03762</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="28" y="155" font-size="11" fill="#8A93A0">01</text><text x="52" y="155" font-size="14.5" font-weight="600" fill="#44505F">研究背景与目的</text>
+    <text x="28" y="231" font-size="11" fill="#8A93A0">02</text><text x="52" y="231" font-size="14.5" font-weight="600" fill="#44505F">技术路径</text>
+    <text x="28" y="307" font-size="11" fill="#8A93A0">03</text><text x="52" y="307" font-size="14.5" font-weight="600" fill="#44505F">研讨成果</text>
+    <text x="28" y="383" font-size="11" fill="#8A93A0">04</text><text x="52" y="383" font-size="14.5" font-weight="600" fill="#44505F">研究结论</text>
+    <rect x="10" y="428" width="158" height="52" rx="8" fill="#16365C"/><rect x="10" y="428" width="4" height="52" fill="#C0392B"/>
+    <text x="28" y="459" font-size="11" font-weight="700" fill="#FFFFFF">05</text><text x="52" y="459" font-size="14.5" font-weight="700" fill="#FFFFFF">展望与借鉴</text>
+  </g>
+  <text x="20" y="694" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="10" fill="#8A93A0">课题组 · 文献汇报</text>
+
+  <text x="196" y="60" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" font-weight="700" fill="#16365C"><tspan fill="#C0392B">»»</tspan>　5.1　展望与借鉴：高价值，也要看清边界</text>
+  <line x1="196" y1="74" x2="1232" y2="74" stroke="#16365C" stroke-width="1.5"/><circle cx="1232" cy="74" r="3.5" fill="#16365C"/>
+
+  <!-- panel: reference value -->
+  <rect x="196" y="90" width="506" height="396" rx="10" fill="#EEF3FA"/>
+  <rect x="220" y="114" width="26" height="26" rx="4" fill="#16365C"/><text x="233" y="132" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="258" y="133" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#16365C">参考价值</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <circle cx="234" cy="182" r="3.5" fill="#16365C"/><text x="250" y="188" font-size="15.5" font-weight="600">自注意力 + 位置编码可作编码器骨干复用</text><text x="250" y="210" font-size="13.5" fill="#5B6573">即插即用，迁移到本组模型成本低</text>
+    <circle cx="234" cy="252" r="3.5" fill="#16365C"/><text x="250" y="258" font-size="15.5" font-weight="600">多头权重可视化 → 可解释性工具</text><text x="250" y="280" font-size="13.5" fill="#5B6573">观察模型在关注哪些 token / 结构</text>
+    <circle cx="234" cy="322" r="3.5" fill="#16365C"/><text x="250" y="328" font-size="15.5" font-weight="600">架构通用，跨任务迁移潜力大</text><text x="250" y="350" font-size="13.5" fill="#5B6573">后续 BERT / GPT / ViT 均以此为基座</text>
+    <circle cx="234" cy="392" r="3.5" fill="#16365C"/><text x="250" y="398" font-size="15.5" font-weight="600">工程实现成熟，社区生态完善</text><text x="250" y="420" font-size="13.5" fill="#5B6573">主流框架均有高质量实现可直接调用</text>
+    <circle cx="234" cy="456" r="3.5" fill="#16365C"/><text x="250" y="462" font-size="15.5" font-weight="600">训练范式可借鉴：warmup + label smoothing</text>
+  </g>
+
+  <!-- panel: limits & next -->
+  <rect x="726" y="90" width="506" height="396" rx="10" fill="#FFFFFF" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="750" y="114" width="26" height="26" rx="4" fill="#16365C"/><text x="763" y="132" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="788" y="133" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#16365C">局限与后续</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="750" y="188" font-size="15.5" font-weight="700" fill="#C0392B">× 自注意力为 O(n²) 复杂度</text><text x="750" y="210" font-size="13.5" fill="#5B6573">长序列显存 / 计算开销大（n 大时主导）</text>
+    <text x="750" y="258" font-size="15.5" font-weight="700" fill="#C0392B">× 位置编码对超长序列外推有限</text><text x="750" y="280" font-size="13.5" fill="#5B6573">需相对位置 / 旋转位置编码等改进</text>
+    <text x="750" y="328" font-size="15.5" font-weight="700" fill="#16365C">→ 后续方向</text>
+    <circle cx="764" cy="358" r="3.5" fill="#16365C"/><text x="780" y="364" font-size="14.5">先做 RNN → 自注意力消融，验证收益</text>
+    <circle cx="764" cy="392" r="3.5" fill="#16365C"/><text x="780" y="398" font-size="14.5">引入稀疏 / 线性注意力降到近线性复杂度</text>
+    <circle cx="764" cy="426" r="3.5" fill="#16365C"/><text x="780" y="432" font-size="14.5">结合相对位置编码处理更长上下文</text>
+    <circle cx="764" cy="460" r="3.5" fill="#16365C"/><text x="780" y="466" font-size="14.5">在本组任务上对照基线做精度 / 速度评测</text>
+  </g>
+
+  <!-- Q&A band -->
+  <rect x="196" y="504" width="1036" height="150" rx="10" fill="#16365C"/>
+  <rect x="220" y="534" width="76" height="6" fill="#C0392B"/>
+  <text x="220" y="602" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">谢谢聆听<tspan font-size="24" fill="#FFFFFF" fill-opacity="0.7">　Q &amp; A</tspan></text>
+  <text x="220" y="636" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#FFFFFF" fill-opacity="0.66">欢迎提问与讨论</text>
+  <text x="1208" y="556" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#FFFFFF" fill-opacity="0.66">延伸阅读</text>
+  <text x="1208" y="582" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="13" fill="#FFFFFF" fill-opacity="0.82">[1] Vaswani et al. 2017</text>
+  <text x="1208" y="606" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="13" fill="#FFFFFF" fill-opacity="0.82">[2] Devlin et al. BERT 2019</text>
+  <text x="1208" y="630" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="13" fill="#FFFFFF" fill-opacity="0.82">[3] Brown et al. GPT-3 2020</text>
+
+  <line x1="196" y1="684" x2="1232" y2="684" stroke="#D8E0EC" stroke-width="1"/>
+  <text x="196" y="704" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#8A93A0">⑤ 展望与借鉴 · Vaswani et al. 2017</text>
+  <text x="1232" y="704" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#8A93A0">12 / 12</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_09_outlook · content/breathing module ⑤. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; breathing. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="tab" x="64" y="72" width="6" height="28" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="96" font-size="32" font-weight="700">{{ASSERTION_TITLE}}</text>
+  </g>
+  <g id="key-message" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5B6573">
+    <text x="86" y="138" font-size="20" font-weight="600">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="point-1" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="86" y="220" width="36" height="36" fill="#14365C"/>
+    <text x="104" y="245" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="148" y="234" font-size="13" font-weight="600" fill="#5B6573" letter-spacing="1">REFERENCE VALUE</text>
+    <text x="148" y="262" font-size="18" font-weight="400" fill="#1C2430">{{POINT_1}}</text>
+  </g>
+  <g id="point-2" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="86" y="332" width="36" height="36" fill="#14365C" fill-opacity="0.7"/>
+    <text x="104" y="357" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="148" y="346" font-size="13" font-weight="600" fill="#5B6573" letter-spacing="1">LIMITATION</text>
+    <text x="148" y="374" font-size="18" font-weight="400" fill="#1C2430">{{POINT_2}}</text>
+  </g>
+  <g id="point-3" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="86" y="444" width="36" height="36" fill="#14365C" fill-opacity="0.7"/>
+    <text x="104" y="469" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="148" y="458" font-size="13" font-weight="600" fill="#5B6573" letter-spacing="1">NEXT STEP</text>
+    <text x="148" y="486" font-size="18" font-weight="400" fill="#1C2430">{{POINT_3}}</text>
+  </g>
+  <line x1="64" y1="672" x2="1216" y2="672" stroke="#E2E7EE" stroke-width="1"/>
+  <g id="meta" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="696" font-size="12">{{SOURCE}}</text>
+    <text x="640" y="696" font-size="12" text-anchor="middle">{{MODULE_NAME}}</text>
+    <text x="1216" y="696" font-size="12" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

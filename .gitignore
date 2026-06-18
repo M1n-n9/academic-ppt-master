@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+projects/
+exports/
+*_render_check/
+*_render_4k/
+*.tmp
+*.bak

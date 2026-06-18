@@ -1,0 +1,14 @@
+{
+  "academic-blue": {
+    "summary": "Academic deep-navy — white field + ONE deep-blue accent + slate-grey neutrals; paper-reading / 文献汇报, journal clubs, research talks. Pair with mode academic + visual_style academic-clean.",
+    "primary_color": "#14365C"
+  },
+  "academic-graphite": {
+    "summary": "Academic graphite — white field + ONE graphite accent + cool-grey neutrals; the neutral grayscale alternative to academic-blue. Pair with mode academic + visual_style academic-clean.",
+    "primary_color": "#2B3138"
+  },
+  "academic-navy": {
+    "summary": "Academic deep-navy DEFENSE — white field framed by navy chrome, soft-blue numbered panels, pastel-node diagrams + embedded paper figures, charts/tables/KPI + takeaway; navy structure + ONE restrained red highlight. Pair with mode academic (dense-defense profile) + visual_style academic-defense. For 答辩 / 开题 / 中期 / detailed 文献汇报.",
+    "primary_color": "#16365C"
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_08_conclusion · content/breathing module ④. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; breathing. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="tab" x="64" y="72" width="6" height="28" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="96" font-size="32" font-weight="700">{{ASSERTION_TITLE}}</text>
+  </g>
+  <g id="key-message" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5B6573">
+    <text x="86" y="138" font-size="20" font-weight="600">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="body" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="262" font-size="17" font-weight="400">{{IMPLICATION_LINE1}}</text>
+    <text x="86" y="298" font-size="17" font-weight="400">{{IMPLICATION_LINE2}}</text>
+    <text x="86" y="334" font-size="17" font-weight="400">{{IMPLICATION_LINE3}}</text>
+  </g>
+  <g id="stat" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="86" y="420" width="420" height="160" fill="#FFFFFF" stroke="#14365C" stroke-width="1.5" rx="2"/>
+    <text x="112" y="464" font-size="13" font-weight="600" fill="#5B6573" letter-spacing="1">FOR OUR OWN WORK</text>
+    <text x="112" y="538" font-size="72" font-weight="700" fill="#14365C">{{STAT_VALUE}}</text>
+    <text x="112" y="566" font-size="15" font-weight="400" fill="#5B6573">{{STAT_LABEL}}</text>
+  </g>
+  <line x1="64" y1="672" x2="1216" y2="672" stroke="#E2E7EE" stroke-width="1"/>
+  <g id="meta" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="696" font-size="12">{{SOURCE}}</text>
+    <text x="640" y="696" font-size="12" text-anchor="middle">{{MODULE_NAME}}</text>
+    <text x="1216" y="696" font-size="12" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

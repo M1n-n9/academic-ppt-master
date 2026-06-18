@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_01_cover · paper-report cover. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; rx 0-4; no gradient/shadow. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="chrome" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="96" font-size="13" letter-spacing="2">PAPER READING REPORT</text>
+    <text x="1216" y="96" font-size="13" text-anchor="end">{{VENUE_YEAR}}</text>
+  </g>
+  <rect id="tab" x="64" y="120" width="56" height="6" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430" font-weight="700">
+    <text x="64" y="300" font-size="48" letter-spacing="-1">{{PAPER_TITLE}}</text>
+    <text x="64" y="360" font-size="48" letter-spacing="-1">{{PAPER_TITLE_LINE2}}</text>
+  </g>
+  <g id="subtitle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5B6573">
+    <text x="64" y="412" font-size="18" font-weight="400">{{AUTHORS}}</text>
+  </g>
+  <line x1="64" y1="560" x2="1216" y2="560" stroke="#14365C" stroke-width="2"/>
+  <g id="meta" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="64" y="608" font-size="17" font-weight="400">Reporter · {{REPORTER}}</text>
+    <text x="64" y="638" font-size="17" font-weight="400">Advisor · {{ADVISOR}} · {{GROUP}}</text>
+    <text x="1216" y="608" font-size="17" font-weight="400" text-anchor="end">{{DATE}}</text>
+  </g>
+  <g id="meta-mono" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="1216" y="638" font-size="12" text-anchor="end">DOI: {{DOI}}</text>
+  </g>
+</svg>

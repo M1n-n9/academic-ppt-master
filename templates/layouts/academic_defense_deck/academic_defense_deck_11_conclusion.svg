@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <!-- sidebar (module 4) -->
+  <rect x="0" y="0" width="176" height="720" fill="#F2F5FA"/>
+  <line x1="176" y1="0" x2="176" y2="720" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="0" y="0" width="176" height="92" fill="#16365C"/>
+  <text x="20" y="40" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#FFFFFF">ATTENTION</text>
+  <text x="20" y="59" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.72">IS ALL YOU NEED</text>
+  <text x="20" y="80" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="9" fill="#FFFFFF" fill-opacity="0.5">arXiv:1706.03762</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="28" y="155" font-size="11" fill="#8A93A0">01</text><text x="52" y="155" font-size="14.5" font-weight="600" fill="#44505F">研究背景与目的</text>
+    <text x="28" y="231" font-size="11" fill="#8A93A0">02</text><text x="52" y="231" font-size="14.5" font-weight="600" fill="#44505F">技术路径</text>
+    <text x="28" y="307" font-size="11" fill="#8A93A0">03</text><text x="52" y="307" font-size="14.5" font-weight="600" fill="#44505F">研讨成果</text>
+    <rect x="10" y="352" width="158" height="52" rx="8" fill="#16365C"/><rect x="10" y="352" width="4" height="52" fill="#C0392B"/>
+    <text x="28" y="383" font-size="11" font-weight="700" fill="#FFFFFF">04</text><text x="52" y="383" font-size="14.5" font-weight="700" fill="#FFFFFF">研究结论</text>
+    <text x="28" y="459" font-size="11" fill="#8A93A0">05</text><text x="52" y="459" font-size="14.5" font-weight="600" fill="#44505F">展望与借鉴</text>
+  </g>
+  <text x="20" y="694" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="10" fill="#8A93A0">课题组 · 文献汇报</text>
+
+  <text x="196" y="60" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" font-weight="700" fill="#16365C"><tspan fill="#C0392B">»»</tspan>　4.1　结论：更快 / 更并行 / 更强 / 更易迁移</text>
+  <line x1="196" y1="74" x2="1232" y2="74" stroke="#16365C" stroke-width="1.5"/><circle cx="1232" cy="74" r="3.5" fill="#16365C"/>
+
+  <!-- 4 cards -->
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="196" y="90" width="250" height="96" rx="10" fill="#EEF3FA"/>
+    <text x="218" y="132" font-size="22" font-weight="700" fill="#16365C">更并行</text><text x="218" y="160" font-size="13" fill="#5B6573">训练沿序列完全并行</text>
+    <rect x="458" y="90" width="250" height="96" rx="10" fill="#EEF3FA"/>
+    <text x="480" y="132" font-size="22" font-weight="700" fill="#16365C">更快</text><text x="480" y="160" font-size="13" fill="#5B6573">3.5 天 × 8 GPU 达 SOTA</text>
+    <rect x="720" y="90" width="250" height="96" rx="10" fill="#EEF3FA"/>
+    <text x="742" y="132" font-size="22" font-weight="700" fill="#16365C">更强</text><text x="742" y="160" font-size="13" fill="#5B6573">EN→DE +2.0 BLEU</text>
+    <rect x="982" y="90" width="250" height="96" rx="10" fill="#EEF3FA"/>
+    <text x="1004" y="132" font-size="22" font-weight="700" fill="#16365C">更易迁移</text><text x="1004" y="160" font-size="13" fill="#5B6573">句法分析 F1 92.7</text>
+  </g>
+
+  <!-- panel: conclusions -->
+  <rect x="196" y="206" width="506" height="416" rx="10" fill="#F4F6F9"/>
+  <rect x="220" y="230" width="26" height="26" rx="4" fill="#16365C"/><text x="233" y="248" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="258" y="249" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#16365C">研究结论</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <circle cx="234" cy="298" r="3.5" fill="#16365C"/><text x="250" y="304" font-size="15.5" font-weight="600">仅靠注意力即可达到 / 超过 RNN、CNN</text><text x="250" y="326" font-size="13.5" fill="#5B6573">WMT'14 EN→DE 28.4、EN→FR 41.8，均创 SOTA</text>
+    <circle cx="234" cy="370" r="3.5" fill="#16365C"/><text x="250" y="376" font-size="15.5" font-weight="600">训练高度并行，成本大幅下降</text><text x="250" y="398" font-size="13.5" fill="#5B6573">摆脱循环后充分利用 GPU；FLOPs 降约一个量级</text>
+    <circle cx="234" cy="442" r="3.5" fill="#16365C"/><text x="250" y="448" font-size="15.5" font-weight="600">成功迁移到英语成分句法分析</text><text x="250" y="470" font-size="13.5" fill="#5B6573">F1 91.3（仅 WSJ）/ 92.7（半监督），架构通用</text>
+    <circle cx="234" cy="514" r="3.5" fill="#16365C"/><text x="250" y="520" font-size="15.5" font-weight="600">多头注意力提供可解释的关注模式</text><text x="250" y="542" font-size="13.5" fill="#5B6573">可视化显示其学到语法与指代结构</text>
+    <circle cx="234" cy="586" r="3.5" fill="#16365C"/><text x="250" y="592" font-size="15.5" font-weight="600">奠定后续 BERT / GPT 等大模型基座</text>
+  </g>
+
+  <!-- panel: implications -->
+  <rect x="726" y="206" width="506" height="416" rx="10" fill="#FBEEEC"/>
+  <rect x="726" y="206" width="6" height="416" fill="#C0392B"/>
+  <rect x="758" y="230" width="26" height="26" rx="4" fill="#C0392B"/><text x="771" y="248" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="796" y="249" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#C0392B">对本组的启发 · IMPLICATION</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <circle cx="764" cy="298" r="3.5" fill="#C0392B"/><text x="780" y="304" font-size="15.5" font-weight="600">序列 / 图任务可用自注意力替换 RNN 编码器</text><text x="780" y="326" font-size="13.5" fill="#5B6573">编码器骨干可直接复用，迁移成本低</text>
+    <circle cx="764" cy="370" r="3.5" fill="#C0392B"/><text x="780" y="376" font-size="15.5" font-weight="600">预期并行加速 + 更好的长程依赖建模</text><text x="780" y="398" font-size="13.5" fill="#5B6573">尤其利好我们的长序列建模场景</text>
+    <circle cx="764" cy="442" r="3.5" fill="#C0392B"/><text x="780" y="448" font-size="15.5" font-weight="600">多头权重可视化 → 可解释性抓手</text><text x="780" y="470" font-size="13.5" fill="#5B6573">便于分析模型究竟在关注哪些输入</text>
+    <circle cx="764" cy="514" r="3.5" fill="#C0392B"/><text x="780" y="520" font-size="15.5" font-weight="600">下一步：在本组数据上做替换消融实验</text><text x="780" y="542" font-size="13.5" fill="#5B6573">对照 RNN 基线，量化精度 / 速度收益</text>
+    <circle cx="764" cy="586" r="3.5" fill="#C0392B"/><text x="780" y="592" font-size="15.5" font-weight="600">注意 O(n²) 显存，长序列需高效变体</text>
+  </g>
+
+  <line x1="196" y1="684" x2="1232" y2="684" stroke="#D8E0EC" stroke-width="1"/>
+  <text x="196" y="704" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#8A93A0">④ 研究结论与讨论 · Vaswani et al. 2017</text>
+  <text x="1232" y="704" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#8A93A0">11 / 12</text>
+</svg>

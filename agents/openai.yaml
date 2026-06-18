@@ -1,0 +1,4 @@
+interface:
+  display_name: Academic PPT Master
+  short_description: Turn papers into editable academic PPTX decks.
+  default_prompt: Use academic-ppt-master to turn this paper into an editable academic presentation.

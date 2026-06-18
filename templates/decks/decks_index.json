@@ -1,0 +1,12 @@
+{
+  "academic_paper": {
+    "summary": "One-path academic paper-report preset (文献汇报) — fuses the academic-blue brand + academic_paper_report layout and recommends mode academic + visual_style academic-clean. Pass this single path at Step 3 to set up a paper-reading deck.",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#14365C"
+  },
+  "academic_defense": {
+    "summary": "One-path academic-DEFENSE preset — fuses academic-navy brand + academic_defense_deck layout + mode academic (dense-defense). Left-sidebar-TOC chrome, 12 substance-rich panel boards (4-col瓶颈分析, 超参表, 复杂度/结果/消融表, 论文原图与注意力可视化, KPI带), 师妹答辩风. navy + ONE red highlight. For 答辩/开题/中期/detailed 文献汇报.",
+    "primary_color": "#16365C"
+  }
+}

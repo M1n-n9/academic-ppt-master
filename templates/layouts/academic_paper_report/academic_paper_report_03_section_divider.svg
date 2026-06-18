@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_03_section_divider · chapter divider. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; faint big numeral; flat. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="numeral" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="1180" y="520" font-size="200" font-weight="700" fill="#14365C" fill-opacity="0.12" text-anchor="end">{{MODULE_NUM}}</text>
+  </g>
+  <rect id="tab" x="64" y="280" width="6" height="28" fill="#14365C"/>
+  <g id="kicker" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="86" y="262" font-size="13" letter-spacing="2">MODULE {{MODULE_NUM}} / 05</text>
+  </g>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="312" font-size="40" font-weight="700">{{MODULE_NAME}}</text>
+  </g>
+  <g id="framing" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5B6573">
+    <text x="86" y="360" font-size="20" font-weight="400">{{MODULE_FRAMING}}</text>
+  </g>
+  <line x1="64" y1="672" x2="1216" y2="672" stroke="#E2E7EE" stroke-width="1"/>
+  <g id="meta" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="696" font-size="12">{{SOURCE}}</text>
+    <text x="640" y="696" font-size="12" text-anchor="middle">{{MODULE_NAME}}</text>
+    <text x="1216" y="696" font-size="12" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

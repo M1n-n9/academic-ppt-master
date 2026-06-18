@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_10_ending · ending/anchor. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; thin accent rule. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="tab" x="64" y="120" width="56" height="6" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="64" y="232" font-size="48" font-weight="700" letter-spacing="-1">Thank you · Q &amp; A</text>
+  </g>
+  <g id="subtitle" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5B6573">
+    <text x="64" y="278" font-size="20" font-weight="600">{{KEY_MESSAGE}}</text>
+  </g>
+  <line x1="64" y1="332" x2="1216" y2="332" stroke="#14365C" stroke-width="2"/>
+  <g id="references" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="64" y="378" font-size="13" font-weight="600" fill="#5B6573" letter-spacing="1">KEY REFERENCES</text>
+    <text x="64" y="416" font-size="15" font-weight="400" fill="#1C2430">[1] {{REF_1}}</text>
+    <text x="64" y="448" font-size="15" font-weight="400" fill="#1C2430">[2] {{REF_2}}</text>
+    <text x="64" y="480" font-size="15" font-weight="400" fill="#1C2430">[3] {{REF_3}}</text>
+  </g>
+  <g id="meta" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="64" y="608" font-size="17" font-weight="400">Reporter · {{REPORTER}}</text>
+    <text x="64" y="638" font-size="17" font-weight="400">Contact · {{CONTACT}}</text>
+  </g>
+  <g id="meta-mono" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="1216" y="638" font-size="12" text-anchor="end">{{SOURCE}}</text>
+  </g>
+</svg>

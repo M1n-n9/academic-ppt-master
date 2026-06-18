@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_02_roadmap · five-module roadmap (toc). Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; rx 0-4. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="tab" x="64" y="72" width="6" height="28" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="96" font-size="32" font-weight="700">Five modules trace the paper end to end</text>
+  </g>
+  <g id="step-1" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="64" y="200" font-size="40" font-weight="700" fill="#14365C">01</text>
+    <text x="160" y="194" font-size="20" font-weight="600" fill="#1C2430">{{MODULE_1_NAME}}</text>
+    <text x="160" y="222" font-size="16" font-weight="400" fill="#5B6573">{{MODULE_1_DESC}}</text>
+    <line x1="64" y1="244" x2="1216" y2="244" stroke="#E2E7EE" stroke-width="1"/>
+  </g>
+  <g id="step-2" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="64" y="296" font-size="40" font-weight="700" fill="#14365C" fill-opacity="0.35">02</text>
+    <text x="160" y="290" font-size="20" font-weight="600" fill="#1C2430">{{MODULE_2_NAME}}</text>
+    <text x="160" y="318" font-size="16" font-weight="400" fill="#5B6573">{{MODULE_2_DESC}}</text>
+    <line x1="64" y1="340" x2="1216" y2="340" stroke="#E2E7EE" stroke-width="1"/>
+  </g>
+  <g id="step-3" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="64" y="392" font-size="40" font-weight="700" fill="#14365C" fill-opacity="0.35">03</text>
+    <text x="160" y="386" font-size="20" font-weight="600" fill="#1C2430">{{MODULE_3_NAME}}</text>
+    <text x="160" y="414" font-size="16" font-weight="400" fill="#5B6573">{{MODULE_3_DESC}}</text>
+    <line x1="64" y1="436" x2="1216" y2="436" stroke="#E2E7EE" stroke-width="1"/>
+  </g>
+  <g id="step-4" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="64" y="488" font-size="40" font-weight="700" fill="#14365C" fill-opacity="0.35">04</text>
+    <text x="160" y="482" font-size="20" font-weight="600" fill="#1C2430">{{MODULE_4_NAME}}</text>
+    <text x="160" y="510" font-size="16" font-weight="400" fill="#5B6573">{{MODULE_4_DESC}}</text>
+    <line x1="64" y1="532" x2="1216" y2="532" stroke="#E2E7EE" stroke-width="1"/>
+  </g>
+  <g id="step-5" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="64" y="584" font-size="40" font-weight="700" fill="#14365C" fill-opacity="0.35">05</text>
+    <text x="160" y="578" font-size="20" font-weight="600" fill="#1C2430">{{MODULE_5_NAME}}</text>
+    <text x="160" y="606" font-size="16" font-weight="400" fill="#5B6573">{{MODULE_5_DESC}}</text>
+  </g>
+  <line x1="64" y1="672" x2="1216" y2="672" stroke="#E2E7EE" stroke-width="1"/>
+  <g id="meta" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="696" font-size="12">{{SOURCE}}</text>
+    <text x="640" y="696" font-size="12" text-anchor="middle">Roadmap</text>
+    <text x="1216" y="696" font-size="12" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

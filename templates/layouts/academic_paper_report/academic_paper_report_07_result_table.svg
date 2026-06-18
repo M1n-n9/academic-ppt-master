@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- academic_paper_report_07_result_table · content/dense module ③. Placeholder skin = academic-blue. Recolor: #FFFFFF->bg, #14365C->accent/primary, #F4F6F9->secondary_bg, #1C2430->text, #5B6573->text_secondary, #E2E7EE->border. ONE accent only; flat; hairline grid. -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <rect id="tab" x="64" y="72" width="6" height="28" fill="#14365C"/>
+  <g id="title" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="86" y="96" font-size="32" font-weight="700">{{ASSERTION_TITLE}}</text>
+  </g>
+  <g id="table" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="64" y="168" width="752" height="40" fill="#F4F6F9"/>
+    <text x="88" y="194" font-size="14" font-weight="600" fill="#1C2430">{{TABLE_COL1}}</text>
+    <text x="424" y="194" font-size="14" font-weight="600" fill="#1C2430" text-anchor="middle">{{TABLE_COL2}}</text>
+    <text x="640" y="194" font-size="14" font-weight="600" fill="#1C2430" text-anchor="middle">{{TABLE_COL3}}</text>
+    <text x="792" y="194" font-size="14" font-weight="600" fill="#1C2430" text-anchor="end">{{TABLE_COL4}}</text>
+    <line x1="64" y1="208" x2="816" y2="208" stroke="#14365C" stroke-width="2"/>
+    <text x="88" y="246" font-size="15" font-weight="400" fill="#1C2430">{{TABLE_R1_NAME}}</text>
+    <text x="424" y="246" font-size="15" font-weight="400" fill="#5B6573" text-anchor="middle">{{TABLE_R1_V2}}</text>
+    <text x="640" y="246" font-size="15" font-weight="400" fill="#5B6573" text-anchor="middle">{{TABLE_R1_V3}}</text>
+    <text x="792" y="246" font-size="15" font-weight="400" fill="#1C2430" text-anchor="end">{{TABLE_R1_V4}}</text>
+    <line x1="64" y1="264" x2="816" y2="264" stroke="#E2E7EE" stroke-width="1"/>
+    <text x="88" y="302" font-size="15" font-weight="400" fill="#1C2430">{{TABLE_R2_NAME}}</text>
+    <text x="424" y="302" font-size="15" font-weight="400" fill="#5B6573" text-anchor="middle">{{TABLE_R2_V2}}</text>
+    <text x="640" y="302" font-size="15" font-weight="400" fill="#5B6573" text-anchor="middle">{{TABLE_R2_V3}}</text>
+    <text x="792" y="302" font-size="15" font-weight="400" fill="#1C2430" text-anchor="end">{{TABLE_R2_V4}}</text>
+    <line x1="64" y1="320" x2="816" y2="320" stroke="#E2E7EE" stroke-width="1"/>
+    <text x="88" y="358" font-size="15" font-weight="400" fill="#1C2430">{{TABLE_R3_NAME}}</text>
+    <text x="424" y="358" font-size="15" font-weight="400" fill="#5B6573" text-anchor="middle">{{TABLE_R3_V2}}</text>
+    <text x="640" y="358" font-size="15" font-weight="400" fill="#5B6573" text-anchor="middle">{{TABLE_R3_V3}}</text>
+    <text x="792" y="358" font-size="15" font-weight="400" fill="#1C2430" text-anchor="end">{{TABLE_R3_V4}}</text>
+    <line x1="64" y1="376" x2="816" y2="376" stroke="#E2E7EE" stroke-width="1"/>
+    <rect x="64" y="376" width="752" height="40" fill="#14365C" fill-opacity="0.08"/>
+    <rect x="64" y="376" width="4" height="40" fill="#14365C"/>
+    <text x="88" y="402" font-size="15" font-weight="700" fill="#14365C">{{TABLE_R4_NAME}}</text>
+    <text x="424" y="402" font-size="15" font-weight="600" fill="#14365C" text-anchor="middle">{{TABLE_R4_V2}}</text>
+    <text x="640" y="402" font-size="15" font-weight="600" fill="#14365C" text-anchor="middle">{{TABLE_R4_V3}}</text>
+    <text x="792" y="402" font-size="15" font-weight="700" fill="#14365C" text-anchor="end">{{TABLE_R4_V4}}</text>
+    <line x1="64" y1="416" x2="816" y2="416" stroke="#E2E7EE" stroke-width="1"/>
+  </g>
+  <g id="stat" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <!-- chart-plot-area: 880,168,1216,416 -->
+    <text x="880" y="200" font-size="13" font-weight="600" fill="#5B6573" letter-spacing="1">DECISIVE GAIN</text>
+    <text x="880" y="300" font-size="72" font-weight="700" fill="#14365C">{{STAT_VALUE}}</text>
+    <text x="880" y="334" font-size="15" font-weight="400" fill="#5B6573">{{STAT_LABEL}}</text>
+    <rect x="880" y="380" width="220" height="14" fill="#F4F6F9"/>
+    <rect x="880" y="380" width="176" height="14" fill="#14365C"/>
+  </g>
+  <line x1="64" y1="672" x2="1216" y2="672" stroke="#E2E7EE" stroke-width="1"/>
+  <g id="meta" font-family="'SF Mono', Consolas, 'Courier New', monospace" fill="#5B6573">
+    <text x="64" y="696" font-size="12">{{SOURCE}}</text>
+    <text x="640" y="696" font-size="12" text-anchor="middle">{{MODULE_NAME}}</text>
+    <text x="1216" y="696" font-size="12" text-anchor="end">{{PAGE_NUM}}</text>
+  </g>
+</svg>

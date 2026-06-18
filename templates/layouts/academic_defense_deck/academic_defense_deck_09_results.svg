@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <!-- sidebar (module 3) -->
+  <rect x="0" y="0" width="176" height="720" fill="#F2F5FA"/>
+  <line x1="176" y1="0" x2="176" y2="720" stroke="#D8E0EC" stroke-width="1"/>
+  <rect x="0" y="0" width="176" height="92" fill="#16365C"/>
+  <text x="20" y="40" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#FFFFFF">ATTENTION</text>
+  <text x="20" y="59" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.72">IS ALL YOU NEED</text>
+  <text x="20" y="80" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="9" fill="#FFFFFF" fill-opacity="0.5">arXiv:1706.03762</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <text x="28" y="155" font-size="11" fill="#8A93A0">01</text><text x="52" y="155" font-size="14.5" font-weight="600" fill="#44505F">研究背景与目的</text>
+    <text x="28" y="231" font-size="11" fill="#8A93A0">02</text><text x="52" y="231" font-size="14.5" font-weight="600" fill="#44505F">技术路径</text>
+    <rect x="10" y="276" width="158" height="52" rx="8" fill="#16365C"/><rect x="10" y="276" width="4" height="52" fill="#C0392B"/>
+    <text x="28" y="307" font-size="11" font-weight="700" fill="#FFFFFF">03</text><text x="52" y="307" font-size="14.5" font-weight="700" fill="#FFFFFF">研讨成果</text>
+    <text x="28" y="383" font-size="11" fill="#8A93A0">04</text><text x="52" y="383" font-size="14.5" font-weight="600" fill="#44505F">研究结论</text>
+    <text x="28" y="459" font-size="11" fill="#8A93A0">05</text><text x="52" y="459" font-size="14.5" font-weight="600" fill="#44505F">展望与借鉴</text>
+  </g>
+  <text x="20" y="694" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="10" fill="#8A93A0">课题组 · 文献汇报</text>
+
+  <text x="196" y="60" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" font-weight="700" fill="#16365C"><tspan fill="#C0392B">»»</tspan>　3.3　实验结果：刷新 WMT'14 翻译 SOTA，成本更低</text>
+  <line x1="196" y1="74" x2="1232" y2="74" stroke="#16365C" stroke-width="1.5"/><circle cx="1232" cy="74" r="3.5" fill="#16365C"/>
+
+  <!-- table -->
+  <text x="196" y="112" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#16365C">WMT'14 翻译对比（BLEU↑，训练成本 FLOPs↓）</text>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+    <rect x="196" y="124" width="640" height="42" fill="#16365C"/>
+    <text x="214" y="151" font-size="13.5" font-weight="700" fill="#FFFFFF">模型</text>
+    <text x="512" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">EN→DE</text>
+    <text x="620" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">EN→FR</text>
+    <text x="754" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">训练 FLOPs</text>
+    <rect x="196" y="166" width="640" height="46" fill="#FFFFFF"/>
+    <text x="214" y="195" font-size="14" fill="#1C2430">GNMT + RL</text><text x="512" y="195" text-anchor="middle" font-size="14" fill="#5B6573">24.6</text><text x="620" y="195" text-anchor="middle" font-size="14" fill="#5B6573">39.92</text><text x="754" y="195" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="13" fill="#5B6573">2.3e19</text>
+    <rect x="196" y="212" width="640" height="46" fill="#F4F6F9"/>
+    <text x="214" y="241" font-size="14" fill="#1C2430">ConvS2S</text><text x="512" y="241" text-anchor="middle" font-size="14" fill="#5B6573">25.16</text><text x="620" y="241" text-anchor="middle" font-size="14" fill="#5B6573">40.46</text><text x="754" y="241" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="13" fill="#5B6573">9.6e18</text>
+    <rect x="196" y="258" width="640" height="46" fill="#FFFFFF"/>
+    <text x="214" y="287" font-size="14" fill="#1C2430">Transformer (base)</text><text x="512" y="287" text-anchor="middle" font-size="14" fill="#1C2430">27.3</text><text x="620" y="287" text-anchor="middle" font-size="14" fill="#5B6573">38.1</text><text x="754" y="287" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#16365C">3.3e18 ↓</text>
+    <rect x="196" y="304" width="640" height="50" fill="#EEF3FA"/><rect x="196" y="304" width="5" height="50" fill="#C0392B"/>
+    <text x="214" y="335" font-size="15" font-weight="700" fill="#16365C">Transformer (big)</text><text x="512" y="335" text-anchor="middle" font-size="16" font-weight="700" fill="#16365C">28.4</text><text x="620" y="335" text-anchor="middle" font-size="16" font-weight="700" fill="#C0392B">41.8</text><text x="754" y="335" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#16365C">2.3e19</text>
+    <line x1="196" y1="354" x2="836" y2="354" stroke="#D8E0EC" stroke-width="1"/>
+  </g>
+  <text x="196" y="382" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5B6573">base 以全表最低成本（3.3e18）已超越所有此前模型；big 进一步刷新 SOTA。</text>
+
+  <!-- bar chart -->
+  <rect x="858" y="124" width="374" height="266" rx="10" fill="#F4F6F9"/>
+  <text x="882" y="152" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14.5" font-weight="700" fill="#16365C">EN→DE BLEU 对比</text>
+  <g font-family="'Helvetica Neue', Arial, sans-serif">
+    <line x1="884" y1="348" x2="1208" y2="348" stroke="#C3CDDB" stroke-width="1.5"/>
+    <rect x="902" y="226" width="50" height="122" fill="#AFC0D8"/><text x="927" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#5B6573">24.6</text><text x="927" y="368" text-anchor="middle" font-size="11" fill="#5B6573">GNMT</text>
+    <rect x="978" y="221" width="50" height="127" fill="#AFC0D8"/><text x="1003" y="213" text-anchor="middle" font-size="13" font-weight="700" fill="#5B6573">25.2</text><text x="1003" y="368" text-anchor="middle" font-size="11" fill="#5B6573">ConvS2S</text>
+    <rect x="1054" y="200" width="50" height="148" fill="#7E96B8"/><text x="1079" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#16365C">27.3</text><text x="1079" y="368" text-anchor="middle" font-size="11" fill="#5B6573">base</text>
+    <rect x="1130" y="189" width="50" height="159" fill="#C0392B"/><text x="1155" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#C0392B">28.4</text><text x="1155" y="368" text-anchor="middle" font-size="11" font-weight="700" fill="#C0392B">big</text>
+  </g>
+
+  <!-- KPI band -->
+  <rect x="196" y="408" width="1036" height="248" rx="10" fill="#FBEEEC"/>
+  <rect x="196" y="408" width="6" height="248" fill="#C0392B"/>
+  <text x="260" y="512" font-family="'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" fill="#C0392B">41.8</text>
+  <text x="262" y="548" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="600" fill="#5B6573">BLEU · EN→FR 单模型新 SOTA</text>
+  <text x="262" y="596" font-family="'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#16365C">28.4</text>
+  <text x="262" y="622" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5B6573">BLEU · EN→DE（+2.0 over 此前最佳）</text>
+  <line x1="520" y1="436" x2="520" y2="628" stroke="#E3A7B0" stroke-width="1.5"/>
+  <g font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1C2430">
+    <text x="556" y="462" font-size="18" font-weight="700">训练效率：质量与成本「双赢」</text>
+    <circle cx="566" cy="500" r="3.5" fill="#C0392B"/><text x="582" y="506" font-size="15">big 训练仅 <tspan font-weight="700" fill="#C0392B">3.5 天 × 8 × P100 GPU</tspan></text>
+    <circle cx="566" cy="536" r="3.5" fill="#C0392B"/><text x="582" y="542" font-size="15">base 仅 12 小时即超越所有此前模型</text>
+    <circle cx="566" cy="572" r="3.5" fill="#C0392B"/><text x="582" y="578" font-size="15">EN→DE 较此前最佳（含集成）高 +2.0 BLEU</text>
+    <circle cx="566" cy="608" r="3.5" fill="#C0392B"/><text x="582" y="614" font-size="15">训练 FLOPs 比同档 RNN / CNN 低约一个数量级</text>
+  </g>
+
+  <line x1="196" y1="684" x2="1232" y2="684" stroke="#D8E0EC" stroke-width="1"/>
+  <text x="196" y="704" font-family="'Helvetica Neue', Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#8A93A0">③ 研讨成果 · Vaswani et al. 2017 · Table 2</text>
+  <text x="1232" y="704" text-anchor="end" font-family="'SF Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#8A93A0">09 / 12</text>
+</svg>
